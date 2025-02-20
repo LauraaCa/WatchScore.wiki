@@ -8,4 +8,4 @@ Welcome to the WatchScore wiki!
 
 
 ### DESCRIPCION DEL PRODUCTO
-Es una aplicación móvil que permitirá a los usuarios gestionar su colección de películas y series, brindando opciones para organizar, buscar y registrar comentarios y calificaciones de las serios o películas. Brindará la posibilidad del usuario de agregar películas/series a favoritos y recomendar nuevas colecciones con base en sus búsquedas.
+Es una aplicación móvil que permitirá a los usuarios gestionar su colección de películas y series, brindando opciones para organizar, buscar y registrar comentarios y calificaciones de las serios o películas. Se implementa la posibilidad del usuario de agregar películas/series a favoritos y recomendar nuevas colecciones con base en sus búsquedas.
