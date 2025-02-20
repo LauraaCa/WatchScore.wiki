@@ -1,6 +1,4 @@
 **Modelo Conceptual**
-*[Enunciado del proyecto]
-*[Modelo Conceptual]
 --------------
 
 **Modelo Conceptua8l**
