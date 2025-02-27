@@ -6,7 +6,6 @@
 ---------------
 #### **Análisis**
 * [Requerimientos](Requerimientos)
-* [Casos de Uso](Casos-de-uso)
 * [Historias de Usuarios](Historias-de-usuarios)
 * [Backlog](Backlog)
 
