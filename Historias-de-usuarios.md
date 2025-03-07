@@ -6,7 +6,7 @@
 [HU004](HU004) |Recuperación de Contraseña | Como usuario, quiero recuperar mi contraseña mediante mi correo electrónico en caso de olvidarla.| |
 [HU005](HU005) |Edición de Perfil| Como usuario, quiero actualizar mis datos de perfil (nombre, foto, preferencias...) para personalizar mi experiencia.| |
 [HU006](HU006) |Agregar Películas o Series a la Colección| Como usuario, quiero agregar películas o series a mi colección para llevar un registro de lo que he visto o quiero ver.| |
-[HU007](HU007) | Organización en Categorías Personalizadas| Como usuario, quiero crear y personalizar categorías (ej. "Favoritas", "Pendientes", "Clásicos") para organizar mi colección de forma eficiente. | |
+[HU007](HU007) | Organización en Listas Personalizadas| Como usuario, quiero crear y personalizar categorías (ej. "Favoritas", "Pendientes", "Clásicos") para organizar mi colección de forma eficiente. | |
 [HU008](HU008) |Edición y Eliminación de Películas/Series |Como usuario, quiero editar o eliminar elementos de mi colección para mantener mi lista actualizada. | |
 [HU009](HU009) |Búsqueda por Título, Género o Año |Como usuario, quiero buscar películas o series por nombre, género o año de lanzamiento para encontrar contenido de mi interés. | |
 [HU010](HU010) |Filtrado Avanzado | Como usuario, quiero filtrar resultados por popularidad, actores, calificación o duración para refinar mis búsquedas.| |
