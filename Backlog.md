@@ -1,22 +1,22 @@
 | ID | Historia | PHU |
 |----|----------|-----|
 | [HU001](HU001) | Registro de Usuarios| M | 
-| HU02 | Inicio de Sesión | M |  
-| HU03 | Cerrar Sesión | S | 
-| HU04 | Recuperar Contraseña | M | 
-| HU05 | Edición de Perfil | S |  
-| HU07 |***Organización de Listas Personalizadas***| L | 
-| HU08 | Eliminación de Peliculas y Series de la Colección | S |
-| HU09 | Búsqueda por Titulo, Genero o Año | M | 
-| HU10 | Filtro Avanzado | L | 
-| HU11 | Agregar a Favoritos | S | 
-| HU12 | Recomendaciones Personalizadas | XXL |
-| HU13 | Agregar Calificación y Comentarios Públicos | XL | 
-| HU14 | Ver Opiniones de Otros Usuarios | L | 
-| HU15 | Bloqueo y Recuperación de Cuentas| L | 
-| HU16 | Ver detalles del contenido | XL | 
-| HU17 | Marcar Favoritos | M |
-| HU20 | Reseña Comentarios | L | 
-| HU21 | Gestión de Contenido| L | 
-| HU22 | Actualizar Base de Datos | XXL |
-| HU23 | Generar Reportes | XXL |
+| [HU002](HU002) | Inicio de Sesión | M |  
+| [HU003](HU003) | Cerrar Sesión | S | 
+| [HU004](HU004) | Recuperar Contraseña | M | 
+| [HU005](HU005) | Edición de Perfil | S |  
+| [HU006](HU006) |***Organización de Listas Personalizadas***| L | 
+| [HU007](HU007) | Eliminación de Peliculas y Series de la Colección | S |
+| [HU008](HU008) | Búsqueda por Titulo, Genero o Año | M | 
+| [HU009](HU009) | Filtro Avanzado | L | 
+| [HU010](HU010) | Agregar a Favoritos | S | 
+| [HU011](HU011) | Recomendaciones Personalizadas | XXL |
+| [HU012](HU012) | Agregar Calificación y Comentarios Públicos | XL | 
+| [HU013](HU013) | Ver Opiniones de Otros Usuarios | L | 
+| [HU014](HU014) | Bloqueo y Recuperación de Cuentas| L | 
+| [HU015](HU015) | Ver detalles del contenido | XL | 
+| [HU016](HU016) | Marcar Favoritos | M |
+| [HU017](HU017) | Reseña Comentarios | L | 
+| [HU018](HU018) | Gestión de Contenido| L | 
+| [HU019](HU019) | Actualizar Base de Datos | XXL |
+| [HU020](HU020) | Generar Reportes | XXL |
