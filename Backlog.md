@@ -1,10 +1,10 @@
 | Prioridad | ID | Historia | PHU |
 |-----------|----|----------|-----|
 | 1 | HU01 | Registro de Usuarios| M | 
-| 2 | HU02 | Inicio de Sesión | 3 | M |  
-| 3 | HU03 | Cerrar Sesión | 3 | S |  | 
+| 2 | HU02 | Inicio de Sesión | M |  
+| 3 | HU03 | Cerrar Sesión | S | 
 | 4 | HU04 | Recuperar Contraseña | S | 
-| 5 | HU05 | Edición de Perfil | M |  |
+| 5 | HU05 | Edición de Perfil | M |  
 | 6 | HU06 | Agregar Peliculas o Series a la Colección | S |
 | 7 | HU07 |**Organización de Listas Personalizadas **| L | 
 | 8 | HU08 | Edición y Eliminación de Peliculas y Series | L|
