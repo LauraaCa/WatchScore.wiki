@@ -5,7 +5,7 @@
 | 3 | HU03 | Cerrar Sesión | S | 
 | 4 | HU04 | Recuperar Contraseña | M | 
 | 5 | HU05 | Edición de Perfil | S |  
-| 7 | HU07 |**Organización de Listas Personalizadas **| L | 
+| 7 | HU07 |*Organización de Listas Personalizadas*| L | 
 | 8 | HU08 | Eliminación de Peliculas y Series de la Colección | S |
 | 9 | HU09 | Búsqueda por Titulo, Genero o Año | M | 
 | 10 | HU10 | Filtro Avanzado | L | 
