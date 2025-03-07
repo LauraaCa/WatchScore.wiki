@@ -1,6 +1,6 @@
 | ID | Historia | PHU |
 |----|----------|-----|
-| HU01 | Registro de Usuarios| M | 
+| [HU001](HU001) | Registro de Usuarios| M | 
 | HU02 | Inicio de Sesión | M |  
 | HU03 | Cerrar Sesión | S | 
 | HU04 | Recuperar Contraseña | M | 
