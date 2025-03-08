@@ -19,3 +19,4 @@
 [HU017](HU017) | Reseña comentarios |Como usuario, quiero marcar comentarios como "útiles" o "irrelevantes" para mejorar la calidad de las reseñas en la plataforma.| |
 [HU018](HU018) | Gestión de comentarios| Como administrador, quiero gestionar y moderar los comentarios de los usuarios para garantizar un ambiente seguro y respetuoso.| |
 [HU019](HU019) |Generar reportes | Como administrador, quiero generar reportes sobre la actividad de los usuarios para analizar el uso de la aplicación y mejorarla.| |
+[HU020](HU020) | Ver toda la información en una pantalla | Como usuario, quiero acceder a una pantalla donde se muestre toda la información relevante en un solo lugar, para poder visualizar fácilmente los datos sin necesidad de navegar por múltiples secciones.| |
