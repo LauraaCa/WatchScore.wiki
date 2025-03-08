@@ -5,7 +5,7 @@
 [HU003](HU003) |Cerrar Sesión |Como usuario, quiero cerrar sesión de forma segura cuando lo desee para proteger mi información. | |
 [HU004](HU004) |Recuperación de Contraseña | Como usuario, quiero recuperar mi contraseña mediante mi correo electrónico en caso de olvidarla.| |
 [HU005](HU005) |Edición de Perfil| Como usuario, quiero actualizar mi información personal (nombre, foto, preferencias...) para personalizar mi experiencia.| |
-[HU006](HU006) | Organización en Listas Personalizadas| Como usuario, quiero crear y personalizar categorías (ej. "Favoritas", "Pendientes", "Clásicos") para organizar mi colección de forma eficiente. | |
+[HU006](HU006) | Listas Personalizadas| Como usuario, quiero crear y personalizar categorías (ej. "Favoritas", "Pendientes", "Clásicos") para organizar mi colección en carpetas de forma eficiente. | |
 [HU007](HU007) | Eliminación de Películas/Series |Como usuario, quiero editar o eliminar elementos de mi colección para mantener mi lista actualizada. | |
 [HU008](HU008) |Búsqueda por Título, Género o Año |Como usuario, quiero buscar películas o series por nombre, género o año de lanzamiento para encontrar contenido de mi interés. | |
 [HU009](HU009) |Filtrado Avanzado | Como usuario, quiero filtrar resultados por popularidad, actores, calificación o duración para refinar mis búsquedas.| |
