@@ -1,7 +1,7 @@
 |Código | Descripción |Rol | Usuario Funcional|
 |-|-|-|-|
 |RF-001 | El sistema debe permitir el registro de usuarios proporcionando correo electrónico, nombre completo, celular, fecha de nacimiento, ciudad, foto y contraseña. | Cliente | Alejandra|
-|RF-002|El sistema debe permitir a los usuarios iniciar sesión con su correo electrónico y contraseña registrados.|Cliente|Alejandra|
+|RF-002|El sistema debe permitir a los usuarios iniciar sesión con su correo electrónico y contraseña registrados.|Cliente/Administrador|Alejandra|
 |RF-003 | El sistema debe permitir a los usuarios cerrar sesión de forma segura mediante un botón visible en la interfaz. | Cliente | Camilo
 |RF-004 | El sistema debe permitir la recuperación de contraseña enviando un enlace de restablecimiento al correo electrónico registrado. | Cliente | Alejandra|
 |RF-005 | El sistema debe permitir a los usuarios actualizar su perfil editando nombre completo, celular, ciudad, foto de perfil y contraseña desde la configuración de cuenta. | Cliente | Camilo|
