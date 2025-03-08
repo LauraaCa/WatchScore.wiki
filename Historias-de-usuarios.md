@@ -17,6 +17,6 @@
 [HU015](HU015) | Ver detalles del contenido | Como usuario, quiero visualizar detalles de una película o serie (sinopsis, elenco, tráiler, calificaciones, duración, etc.) para decidir si la quiero ver.| |
 [HU016](HU016) | Marcar Favoritos | Como usuario, quiero marcar una película o serie como "vista" para actualizar mi progreso. | |
 [HU017](HU017) | Reseña comentarios |Como usuario, quiero marcar comentarios como "útiles" o "irrelevantes" para mejorar la calidad de las reseñas en la plataforma.| |
-[HU018](HU018) | Gestión contenido| Como administrador, quiero gestionar y moderar los comentarios de los usuarios para garantizar un ambiente seguro y respetuoso.| |
+[HU018](HU018) | Gestión COMENTARIOS| Como administrador, quiero gestionar y moderar los comentarios de los usuarios para garantizar un ambiente seguro y respetuoso.| |
 [HU019](HU019) | Actualizar base de datos |Como administrador, quiero agregar y actualizar la base de datos de películas y series para mantener la información actualizada. | |
 [HU020](HU020) |Generar reportes | Como administrador, quiero generar reportes sobre la actividad de los usuarios para analizar el uso de la aplicación y mejorarla.| |
