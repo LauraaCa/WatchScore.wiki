@@ -18,5 +18,6 @@
 | [HU016](HU016) |* Marcar Favoritos | M |  | 
 | [HU017](HU017) | Reseña Comentarios | L | 
 | [HU018](HU018) | Gestión de Contenido| L | 
-| [HU019](HU019) |* Actualizar Base de Datos | XXL | X |  |  | JUAN VELASCO / LAURA CASTAÑEDA| 
-| [HU020](HU020) | Generar Reportes | XXL |
+| [HU019](HU019) | Generar Reportes | XXL |
+| [HU020](HU020) | *Ver toda la información en una pantalla | M | | | | |
+| [HU021](HU021) | *Ver y gestionar colecciones con listas personalizadas | M | | | | |
