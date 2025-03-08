@@ -11,11 +11,11 @@
 [HU009](HU009) |Filtrado Avanzado | Como usuario, quiero filtrar resultados por popularidad, actores, calificación o duración para refinar mis búsquedas.| |
 [HU010](HU010) | Agregar a Favoritos| Como usuario, quiero marcar películas y series como favoritas para encontrarlas fácilmente. | |
 [HU011](HU011) |Recomendaciones Personalizadas | Como usuario, quiero recibir recomendaciones de películas y series basadas en mis gustos y búsquedas.| |
-[HU012](HU012) | Agregar Calificación y Comentarios publica| Como usuario, quiero calificar y dejar comentarios en las películas y series que he visto para compartir mi opinión. | |
+[HU012](HU012) | Agregar Calificación y Comentarios públicos| Como usuario, quiero calificar y dejar comentarios en las películas y series que he visto para compartir mi opinión. | |
 [HU013](HU013) | Ver Opiniones de Otros Usuarios| Como usuario, quiero ver las calificaciones y reseñas de otros para ayudarme a decidir qué ver.| |
 [HU014](HU014) |Bloqueo y Recuperación de Cuenta |Como usuario, quiero poder bloquear temporalmente mi cuenta o recuperarla en caso de actividad sospechosa. | |
 [HU015](HU015) | Ver detalles del contenido | Como usuario, quiero visualizar detalles de una película o serie (sinopsis, elenco, tráiler, calificaciones, duración, etc.) para decidir si la quiero ver.| |
-[HU016](HU016) | Marcar Favoritos | Como usuario, quiero marcar una película o serie como "vista" para actualizar mi progreso. | |
+[HU016](HU016) | Marcar como Vista| Como usuario, quiero marcar una película o serie como "vista" para actualizar mi progreso. | |
 [HU017](HU017) | Reseña comentarios |Como usuario, quiero marcar comentarios como "útiles" o "irrelevantes" para mejorar la calidad de las reseñas en la plataforma.| |
-[HU018](HU018) | Gestión COMENTARIOS| Como administrador, quiero gestionar y moderar los comentarios de los usuarios para garantizar un ambiente seguro y respetuoso.| |
-[HU020](HU020) |Generar reportes | Como administrador, quiero generar reportes sobre la actividad de los usuarios para analizar el uso de la aplicación y mejorarla.| |
+[HU018](HU018) | Gestión de comentarios| Como administrador, quiero gestionar y moderar los comentarios de los usuarios para garantizar un ambiente seguro y respetuoso.| |
+[HU019](HU019) |Generar reportes | Como administrador, quiero generar reportes sobre la actividad de los usuarios para analizar el uso de la aplicación y mejorarla.| |
