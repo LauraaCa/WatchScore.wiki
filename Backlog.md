@@ -1,7 +1,7 @@
 | ID | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable| 
 |----|----------|-----|----|----------|-----|----| 
 | [HU001](HU001) | * Registro de Usuario | M | X |   |   | LAURA CASTAÑEDA | 
-| [HU002](HU002) | * Inicio de Sesión | M | X |  |   | LAURA CASTAÑEDA | 
+| [HU002](HU002) | * Inicio de Sesión | M | X |  |   | JUAN VELASCO | 
 | [HU003](HU003) | * Cerrar Sesión | S |  | 
 | [HU004](HU004) | Recuperar Contraseña | M |  | 
 | [HU005](HU005) | Edición de Perfil | S |  |    
@@ -18,5 +18,5 @@
 | [HU016](HU016) |* Marcar Favoritos | M |  | 
 | [HU017](HU017) | Reseña Comentarios | L | 
 | [HU018](HU018) | Gestión de Contenido| L | 
-| [HU019](HU019) |* Actualizar Base de Datos | XXL | X |  |  | JUAN VELASCO | 
+| [HU019](HU019) |* Actualizar Base de Datos | XXL | X |  |  | JUAN VELASCO / LAURA CASTAÑEDA| 
 | [HU020](HU020) | Generar Reportes | XXL |
