@@ -5,7 +5,7 @@
 | [HU003](HU003) | Cerrar Sesión | S | 
 | [HU004](HU004) | Recuperar Contraseña | M | 
 | [HU005](HU005) | Edición de Perfil | S |  
-| [HU006](HU006) |***Organización de Listas Personalizadas***| L | 
+| [HU006](HU006) |**Listas Personalizadas***| L | 
 | [HU007](HU007) | Eliminación de Peliculas y Series de la Colección | S |
 | [HU008](HU008) | Búsqueda por Titulo, Genero o Año | M | 
 | [HU009](HU009) | Filtro Avanzado | L | 
