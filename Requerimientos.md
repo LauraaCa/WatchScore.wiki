@@ -19,3 +19,4 @@
 |RF-017 | El sistema debe permitir a los administradores gestionar y moderar los comentarios de los usuarios mediante una interfaz de administración. | Administrador | Camilo|
 |RF-018 | El sistema debe permitir a los administradores generar reportes detallados sobre la actividad de los usuarios, incluyendo tendencias de visualización y calificaciones, con opción de exportar los datos en un formato Excel.| Administrador | Camilo|
 |RF-019 |El sistema debe permitir a los usuarios seguir a otros usuarios y ver sus listas públicas de películas y series. | Cliente |Laura|
+|RF-020| El sistema debe proporcionar una pantalla en la que el usuario pueda visualizar toda la información relevante sin necesidad de cambiar de vista o menú. | Cliente | Juan |
