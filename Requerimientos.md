@@ -17,5 +17,5 @@
 |RF-015 | El sistema debe mostrar detalles de una película o serie, incluyendo sinopsis, elenco, tráiler, calificaciones y duración. | Cliente | Camilo|
 |RF-016 | El sistema debe permitir a los usuarios marcar comentarios como "útiles" o "irrelevantes" mediante un sistema de votación visible para otros usuarios. | Cliente | Alejandra|
 |RF-017 | El sistema debe permitir a los administradores gestionar y moderar los comentarios de los usuarios mediante una interfaz de administración. | Administrador | Camilo|
-|RF-018 | El sistema debe permitir a los administradores agregar y actualizar la base de datos de películas y series a través de un panel de gestión. | Administrador | Alejandra|
-|RF-019 | El sistema debe permitir a los administradores generar reportes detallados sobre la actividad de los usuarios, incluyendo tendencias de visualización y calificaciones, con opción de exportar los datos en un formato Excel.| Administrador | Camilo|
+|RF-018 | El sistema debe permitir a los administradores generar reportes detallados sobre la actividad de los usuarios, incluyendo tendencias de visualización y calificaciones, con opción de exportar los datos en un formato Excel.| Administrador | Camilo|
+|RF-019 |El sistema debe permitir a los usuarios seguir a otros usuarios y ver sus listas públicas de películas y series. | Cliente |Laura|
