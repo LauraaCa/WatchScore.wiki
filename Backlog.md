@@ -1,4 +1,4 @@
-| ID | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 4 |Responsable| 
+| ID | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |Responsable| 
 |----|----------|-----|----|----------|-----|----|-----|----| 
 | [HU001](HU001) | * Registro de Usuario | M | X |   |  |   |   | LAURA CASTAÑEDA | 
 | [HU002](HU002) | * Inicio de Sesión | M | X | |   | |   | JUAN VELASCO | 
