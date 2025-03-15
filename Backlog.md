@@ -2,11 +2,11 @@
 |----|----------|-----|----|----------|-----|----|-----|----| 
 | [HU001](HU001) | Registro de Usuario | M | X |   |  |   |   | LAURA CASTAÑEDA | 
 | [HU002](HU002) | Inicio de Sesión | M | X | |   | |   | JUAN VELASCO | 
-| [HU003](HU03) | Cerrar Sesión | S |  | |   | |   |  | 
-| [HU004](HU004) | Recuperación de Contraseña | M |  | |   | |   |  | 
-| [HU005](HU005) | Edición de Perfil | M |  | |   | |   |  | 
+| [HU003](HU03) | Cerrar Sesión | S |  | | X  | |   | LAURA CASTAÑEDA | 
+| [HU004](HU004) | Recuperación de Contraseña | M |  | |   | X |   | JUAN VELASCO  | 
+| [HU005](HU005) | Edición de Perfil | M |  | |   | |   | LAURA CASTAÑEDA | 
 | [HU006](HU006) | Listas Personalizadas| L |  | X | |   |  | LAURA CASTAÑEDA |
-| [HU007](HU007) | Eliminación de Películas/Series | M |  |  | |   | |  | 
+| [HU007](HU007) | Eliminación de Películas/Series | M |  |  | |   | | JUAN VELASCO | 
 | [HU008](HU008) | Búsqueda por Titulo, Genero o Año | M |  | X | |   | | JUAN VELASCO | 
 | [HU009](HU009) | Filtro Avanzado | L |  |  | X | |   | JUAN VELASCO |
 | [HU010](HU010) | Agregar a Favoritos | S |  |  | X | |   | LAURA CASTAÑEDA | 
