@@ -10,8 +10,15 @@
 | [HU008](HU008) | Búsqueda por Titulo, Genero o Año | M |  | X | |   | | JUAN VELASCO | 
 | [HU009](HU009) | Filtro Avanzado | L |  |  | X | |   | JUAN VELASCO |
 | [HU010](HU010) | Agregar a Favoritos | S |  |  | X | |   | LAURA CASTAÑEDA | 
+| [HU011](HU011) | Recomendaciones Personalizadas| M |  |  |  | X |   | JUAN VELASCO | 
+| [HU012](HU012) | Agregar Calificación y Comentarios públicos| L |  |  |  | X|   | LAURA CASTAÑEDA | 
+| [HU013](HU013) | Ver Opiniones de Otros Usuarios| M |  |  |  | | X | JUAN VELASCO | 
+| [HU014](HU014) | Bloqueo y Recuperación de Cuenta | L |  |  |  | X |   | LAURA CASTAÑEDA | 
 | [HU015](HU015) | Ver detalles del contenido | XL |  | X |  | |   |LAURA CASTAÑEDA |
-| [HU016](HU016) | Marcar como Vista| M |  |  | X |  |   |JUAN VELASCO  | 
+| [HU016](HU016) | Marcar como Vista| M |  |  | | X |   |JUAN VELASCO  | 
+| [HU017](HU017) | Reseña comentarios| S |  |  |  |  | X  |JUAN VELASCO  | 
+| [HU018](HU018) | Gestión de comentarios| L |  |  |  |  |  X |JUAN VELASCO| 
+| [HU019](HU019) | Generar reportes| L |  |  |  |  |  X |LAURA CASTAÑEDA| 
 | [HU020](HU020) | **Ver toda la información en una pantalla** | XL | X |  | |   | | JUAN VELASCO |
 | [HU021](HU021) | Ver y gestionar colecciones con listas personalizadas | M |  | X | |   |  | LAURA CASTAÑEDA |
 
