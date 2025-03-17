@@ -17,7 +17,7 @@
 | [HU015](HU015) | Ver detalles del contenido | XL |  | X |  | |  | |LAURA CASTAÑEDA |
 | [HU016](HU016) | Marcar como Vista| M |  |  | | X |   |  | JUAN VELASCO  | 
 | [HU017](HU017) | Reseña comentarios| S |  |  |  |  | X  | | JUAN VELASCO  | 
-| [HU018](HU018) | Gestión de comentarios| L |  |  |  |  |  X | |JUAN VELASCO| 
+| [HU018](HU018) | Gestión de comentarios| L |  |  |  |  |  | X |JUAN VELASCO| 
 | [HU019](HU019) | Generar reportes| L |  |  |  |  |  X |  | LAURA CASTAÑEDA| 
 | [HU020](HU020) | **Ver toda la información en una pantalla** | XL | X |  | |   | |  | JUAN VELASCO |
 | [HU021](HU021) | Ver y gestionar colecciones con listas personalizadas | M |  | X | |   |  |  | LAURA CASTAÑEDA |
