@@ -7,12 +7,13 @@
 #### **Análisis**
 * [Requerimientos](Requerimientos)
 * [Historias de Usuarios](Historias-de-usuarios)
-* [Backlog](Backlog)
+* [Backlog] (Backlog)
+* [Backlog Completo](Backlog-completo)
 
 ---------------
 
-#### **Diseño UML de la solución**
-* [Diseño UML de la solución](Diseño-UML-solucion)
+#### **Daily Scrum**
+* [Daily's](Daily)
 
 ----------------
 
