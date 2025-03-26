@@ -8,14 +8,16 @@ Historia de usuario pivote
 A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
 | ID | Descripción | Horas |
 |----|-------------|-------|
-| 1 | Diseño de la interfaz de usuario (UI) | 5H |
-| 2 | Consumo de la API | 7H |
-| 3 | Implementación de la visualización de datos | 6H |
-| 4 | Implementación de detalles de películas y series | 7H |
-| 5 | Diseño responsivo y accesibilidad | 4H |
-| 6 | Pruebas y ajustes | 5H |
-|   | Total de horas | 34H |
+| 1 | Diseño de la interfaz de usuario (UI) | 5 |
+| 2 | Consumo de la API | 7 |
+| 3 | Implementación de la visualización de datos | 6 |
+| 4 | Implementación de detalles de películas y series | 7 |
+| 5 | Diseño responsivo y accesibilidad | 4 |
+| 6 | Pruebas y ajustes | 5 |
+|   | Total de horas | 34 |
 
+
+### Backlog MVP 
 | ID | Historia | PHU | Sprint 1 | Sprint 2 |
 |----|----------|-----|----|----|
 | [HU001](HU001) | Registro de Usuario | M | X | 
