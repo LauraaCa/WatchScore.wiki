@@ -14,7 +14,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 | 4 | Implementación de detalles de películas y series | 7 |
 | 5 | Diseño responsivo y accesibilidad | 4 |
 | 6 | Pruebas y ajustes | 5 |
-|   | Total de horas | 34 |
+|   | Total de horas | 44 |
 
 
 ### Backlog MVP 
