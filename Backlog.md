@@ -28,10 +28,10 @@ A continuación se detallan las actividades necesarias para completar la histori
 | [HU008](HU008) | Búsqueda por Titulo, Genero o Año | M |  | X |  | |
 | [HU015](HU015) | Ver detalles del contenido | XL |  | X |  | |
 | [HU010](HU010) | Agregar a Favoritos | S |  |  | X | |
-| [HU007](HU007) | Eliminación de Películas/Series | M |  | X |  | |
-| [HU016](HU016) | Marcar como Vista| M |  |  X|  | |
 | [HU003](HU03) | Cerrar Sesión | S |  |  | X |  |
 | [HU012](HU012) | Agregar Calificación y Comentarios públicos| L |  | | X|  |
+| [HU007](HU007) | Eliminación de Películas/Series | M |  | X |  | |
+| [HU016](HU016) | Marcar como Vista| M |  |  X|  | |
 | [HU021](HU021) | Ver y gestionar colecciones con listas personalizadas | M |  |  | | |
 
 PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
