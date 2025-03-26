@@ -19,7 +19,7 @@ A continuación se detallan las actividades necesarias para completar la histori
 
 ### Backlog MVP 
 | ID | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 |Sprint 4 |
-|----|----------|-----|----|----|----|
+|----|----------|-----|----|----|----|----|
 | [HU001](HU001) | Registro de Usuario | M | X | | | |
 | [HU002](HU002) | Inicio de Sesión | M | X | | | |
 | [HU005](HU005) | Edición de Perfil | M | X | | | |
