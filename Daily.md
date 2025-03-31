@@ -17,7 +17,7 @@
 
 ## SPRINT 1
 | ID | Historia | PHU | Sprint 1 | 
-|----|----------|-----|
+|----|----------|-----|----|
 | [HU020](HU020) | **Ver toda la información en una pantalla (peliculas y series)** | L | X | 
 | [HU026](HU026) | Ver perfil del usuario | M | X |
 | [HU015](HU015) | Ver detalles del contenido | XL | X | 
