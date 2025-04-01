@@ -5,7 +5,7 @@
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU001 | Laura Castañeda | Implementé la entidad, servicio, repositorio y controlador para el registro de usuarios | Ejecutando pruebas unitarias en Talend API y ajustando validaciones | Subir cambios al Git en rama HU01 y verificar posibles errores|
-| HU002 | Juan Velasco | Cree los metodos Get y UsuarioRepositorio para validar los datos en la base de datos con JPA  | Validando la persistencia de datos en PostgreSQL | Agregar validaciones de correo único y manejo de excepciones |
+| HU002 | Juan Velasco | Cree los metodos Get y UsuarioRepositorio para validar los datos en la base de datos  | Validando la persistencia de datos en PostgreSQL | Agregar validaciones de correo único y manejo de excepciones |
 
 ## Daily 1  
 📅 **Fecha:** 26-03-2025 ⏰ **Hora:** 8:00 PM
