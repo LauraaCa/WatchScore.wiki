@@ -1,11 +1,19 @@
+## Daily 3
+📅 **Fecha:** 01-04-2025 ⏰ **Hora:** 7:00 PM
+
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU001 | Laura Castañeda | Ejecutando pruebas unitarias en Talend API y ajustando validaciones | Subir cambios al Git en rama HU01 y verifiqué posibles errores   | Reunirnos para dividir las tareas del sprint y redefinir las HU de los sprints|
+| HU002 | Juan Velasco | Validando la persistencia de datos en PostgreSQL | Agregué validaciones de correo único y manejo de excepciones   | Reunirnos para dividir las tareas del sprint y redefinir las HU de los sprints |
 
 ## Daily 2
 📅 **Fecha:** 28-03-2025 ⏰ **Hora:** 8:00 PM
 
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
-| HU001 | Laura Castañeda | Implementé la entidad, servicio, repositorio y controlador para el registro de usuarios | Ejecutando pruebas unitarias en Talend API y ajustando validaciones | Subir cambios al Git en rama HU01 y verificar posibles errores|
-| HU002 | Juan Velasco | Cree los metodos Get y UsuarioRepositorio para validar los datos en la base de datos  | Validando la persistencia de datos en PostgreSQL | Agregar validaciones de correo único y manejo de excepciones |
+| HU001 | Laura Castañeda | Subí el repositorio a Github en la rama master y creé la rama developer | Implementar la entidad, servicio, repositorio y controlador para el registro de usuarios | Ejecutar las pruebas unitarias en Talend API y ajustar validaciones 
+| HU002 | Juan Velasco | Implementé las migraciones y probé conexiones |Crear los métodos Get y UsuarioRepositorio para validar los datos en la base de datos | Validar la persistencia de datos en PostgreSQL 
+
 
 ## Daily 1  
 📅 **Fecha:** 26-03-2025 ⏰ **Hora:** 8:00 PM
