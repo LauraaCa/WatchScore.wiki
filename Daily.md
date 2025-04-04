@@ -4,7 +4,7 @@
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU002 | Laura Castañeda | Reunión para dividir las tareas del sprint y redefinir las HU de los Sprint | Creación de las carpetas correspondientes en el proyecto y desarrollo del registro con validación a través de la API de Talend de películas y series. | Continuar con el desarrollo del registro de series, ya que el registro de series me genera un error en la Talend API, pero no en SQL Server.|
-| HU002 | Juan Velasco | Reunión para dividir las tareas del sprint y redefinir las HU de los Sprint |Me informé sobre cómo realizar las relaciones de uno a muchos para implementarlas en un filtro de búsqueda. |Realizar las validaciones de los filtros para que se puedan buscar las películas en las que aparece un actor específico.|
+| HU002 | Juan Velasco | Reunión para dividir las tareas del sprint y redefinir las HU de los Sprint | Relaciones de uno a muchos para implementarlas en un filtro de búsqueda. |Realizar las validaciones de los filtros para que se puedan buscar las películas en las que aparece un actor específico.|
 
 ## Daily 3
 📅 **Fecha:** 01-04-2025 ⏰ **Hora:** 7:00 PM
