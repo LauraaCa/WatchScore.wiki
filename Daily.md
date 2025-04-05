@@ -1,3 +1,12 @@
+## Daily 5
+📅 **Fecha:** 04-04-2025 ⏰ **Hora:** 6:00 PM
+
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU002 | Laura Castañeda | Solucione el registro de series, ya es posible registrar peliculas y series sin actor | Implemento las relaciones ManyToMany en las tres entidades (actor,serie,pelicula)| Realizare la creación de peliculas y series agregando actores y implementar que me muestre las peliculas y series que tenga un actor cuando los liste.|
+| HU002 | Juan Velasco |
+
+
 ## Daily 4
 📅 **Fecha:** 02-04-2025 ⏰ **Hora:** 4:00 PM
 
