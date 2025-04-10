@@ -41,8 +41,21 @@
 | HU002 | Juan Velasco | Configure la base de datos en postgress con rol  | Cree las tablas y relaciones principales | Implementar las migraciones y probar conexiones |
 
 ## SPRINT 1
-| ID | Historia | PHU | Sprint 1 | 
-|----|----------|-----|----|
-| [HU020](HU020) | **Ver toda la información en una pantalla (peliculas y series)** | L | X | 
-| [HU026](HU026) | Ver perfil del usuario | M | X |
-| [HU015](HU015) | Ver detalles del contenido | XL | X | 
+| ID             | Historia | PHU | Sprint 1 | Responsable |
+|----------------|----------|-----|----------|-------------|
+| [HU001](HU001) | Registro de Usuario          | M | X | LAURA CASTAÑEDA | 
+| [HU002](HU002) | Inicio de Sesión del usuario | M | X | JUAN VELASCO | 
+| [HU005](HU005) | Ver perfil del usuario | M | X |JUAN VELASCO |
+| [HU007](HU007) | Registro de Peliculas | L | X |LAURA CASTAÑEDA |
+| [HU008](HU008) | Registro de Series| L | X |LAURA CASTAÑEDA |
+| [HU009](HU009) | Registro de Actores| L | X |JUAN VELASCO |
+| [HU010](HU010) | Registro de Directores| L | X | JUAN VELASCO |
+| [HU011](HU011) | Listar todas las peliculas| M | X | LAURA CASTAÑEDA |
+| [HU012](HU012) | Listar todas las series| M | X | LAURA CASTAÑEDA |
+| [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
+| [HU014](HU014) | Listar todos los directores| M | X | JUAN VELASCO |
+| [HU029](HU029) | **Ver toda la información en una pantalla de las peliculas y series** | XL | X | JUAN VELASCO |
+| [HU032](HU032) | Búsqueda por nombre de actor| | X | JUAN VELASCO |
+| [HU033](HU033) | Búsqueda por nombre de director| | X | JUAN VELASCO |
+
+
