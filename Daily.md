@@ -55,7 +55,7 @@
 | [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
 | [HU014](HU014) | Listar todos los directores| M | X | JUAN VELASCO |
 | [HU029](HU029) | **Ver toda la información en una pantalla de las peliculas y series** | XL | X | JUAN VELASCO |
-| [HU032](HU032) | Búsqueda por nombre de actor| | X | JUAN VELASCO |
-| [HU033](HU033) | Búsqueda por nombre de director| | X | JUAN VELASCO |
+| [HU032](HU032) | Búsqueda por nombre de actor| L | X | JUAN VELASCO |
+| [HU033](HU033) | Búsqueda por nombre de director| L | X | JUAN VELASCO |
 
 
