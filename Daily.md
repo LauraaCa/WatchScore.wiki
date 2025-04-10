@@ -45,7 +45,6 @@
 |----------------|----------|-----|----------|-------------|
 | [HU001](HU001) | Registro de Usuario          | M | X | LAURA CASTAÑEDA | 
 | [HU002](HU002) | Inicio de Sesión del usuario | M | X | JUAN VELASCO | 
-| [HU005](HU005) | Ver perfil del usuario | M | X |JUAN VELASCO |
 | [HU007](HU007) | Registro de Peliculas | L | X |LAURA CASTAÑEDA |
 | [HU008](HU008) | Registro de Series| L | X |LAURA CASTAÑEDA |
 | [HU009](HU009) | Registro de Actores| L | X |JUAN VELASCO |
