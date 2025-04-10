@@ -49,7 +49,7 @@
 | [HU008](HU008) | Registro de Series| L | X |LAURA CASTAÑEDA |
 | [HU009](HU009) | Registro de Actores| L | X |JUAN VELASCO |
 | [HU011](HU011) | Listar todas las peliculas| M | X | LAURA CASTAÑEDA |
-| [HU012](HU012) | Listar todas las series| M | X | LAURA CASTAÑEDA |
+| [HU012](HU012) | Listar todas las series| M | X | JUAN VELASCO |
 | [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
 | [HU032](HU032) | Búsqueda por nombre de actor| L | X | LAURA CASTAÑEDA |
 
