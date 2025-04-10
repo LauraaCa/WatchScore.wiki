@@ -1,16 +1,13 @@
 ## Daily 7
 📅 **Fecha:** 08-04-2025 ⏰ **Hora:** 8:00 PM
-
-Registro de Peliculas actores
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU012 | Laura Castañeda|  Consulte la base de dato de peliculas para realizar el llamado de todo. | Creo un servicio donde liste todas las peliculas creadas y sus atributos.| Probare con un servicio GET para obtener las series.|
 | HU002| Juan Velasco |	Inicialice el repositorio para el desarrollo del frontend en Flutter| Desarrollo la interfaz del iniciar sesion de la app| Unire los endpoints con los botones del front|
 
+
 ## Daily 6
 📅 **Fecha:** 06-04-2025 ⏰ **Hora:** 4:00 PM
-
-Registro de Peliculas actores
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU008 | Laura Castañeda|  Valide la creación de series con actores ya creados en la base de datos | Implementé un servicio que permite asociar un actor existente a una serie ya creada.| Realizare pruebas unitarias de la creacion de series con actores.|
@@ -19,8 +16,6 @@ Registro de Peliculas actores
 
 ## Daily 5
 📅 **Fecha:** 04-04-2025 ⏰ **Hora:** 4:00 PM
-
-Registro de Peliculas actores
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU008 | Laura Castañeda|  Cree todas las carpetas de serie(persistencia, servicio, controlador, DTO)| Realizo la relación ManyToMany con los actores | Validaré que los actores ingresados al registrar una serie existan en la base de datos.|
