@@ -3,8 +3,8 @@
 
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
-| HU002 | Laura Castañeda | Solucione el registro de series, ya es posible registrar peliculas y series sin actor | Implemento las relaciones ManyToMany en las tres entidades (actor,serie,pelicula)| Realizare la creación de peliculas y series agregando actores y implementar que me muestre las peliculas y series que tenga un actor cuando los liste.|
-| HU002 | Juan Velasco |
+| HU0020 | Laura Castañeda | Solucione el registro de series, ya es posible registrar peliculas y series sin actor | Implemento las relaciones ManyToMany en las tres entidades (actor,serie,pelicula)| Realizare la creación de peliculas y series agregando actores y implementar que me muestre las peliculas y series que tenga un actor cuando los liste.|
+| HU0020 | Juan Velasco |Realice las validaciones de los filtros. | Creo el repositorio del frontend en la rama master | Hare un diseño rapido de inicio de sesion y registro de usuarios|
 
 
 ## Daily 4
