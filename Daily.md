@@ -48,16 +48,11 @@
 | [HU007](HU007) | Registro de Peliculas | L | X |LAURA CASTAÑEDA |
 | [HU008](HU008) | Registro de Series| L | X |LAURA CASTAÑEDA |
 | [HU009](HU009) | Registro de Actores| L | X |JUAN VELASCO |
-| [HU010](HU010) | Registro de Directores| L | X | JUAN VELASCO |
 | [HU011](HU011) | Listar todas las peliculas| M | X | LAURA CASTAÑEDA |
 | [HU012](HU012) | Listar todas las series| M | X | LAURA CASTAÑEDA |
 | [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
-| [HU014](HU014) | Listar todos los directores| M | X | JUAN VELASCO |
 | [HU029](HU029) | **Visualizar detalles (Título y sinopsis ) de películas y series en pantalla principal (Home)** | XL | X | JUAN VELASCO |
-
-
-//// NO LO SE AUN
 | [HU032](HU032) | Búsqueda por nombre de actor| L | X | LAURA CASTAÑEDA |
-| [HU033](HU033) | Búsqueda por nombre de director| L | X | LAURA CASTAÑEDA|
+
 
 
