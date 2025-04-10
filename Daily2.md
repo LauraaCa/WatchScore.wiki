@@ -8,3 +8,4 @@
 | [HU019](HU019) | Agregar peliculas a listas personalizadas| L | X |LAURA CASTAÑEDA |
 | [HU020](HU020) | Agregar series a listas personalizadas| L | X |LAURA CASTAÑEDA | 
 | [HU029](HU029) | **Visualizar detalles (Título y sinopsis ) de películas y series en pantalla principal (Home)** | XL | X |JUAN VELASCO |
+| [HU032](HU032) | Búsqueda por nombre de actor| L | X | LAURA CASTAÑEDA |
