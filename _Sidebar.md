@@ -7,7 +7,6 @@
 #### **Análisis**
 * [Requerimientos](Requerimientos)
 * [Historias de Usuarios](Historias-de-usuarios)
-* [Backlog](Backlog)
 * [Backlog Completo](Backlog-completo)
 
 ---------------
