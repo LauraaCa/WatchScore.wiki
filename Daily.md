@@ -53,7 +53,7 @@
 | [HU012](HU012) | Listar todas las series| M | X | LAURA CASTAÑEDA |
 | [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
 | [HU014](HU014) | Listar todos los directores| M | X | JUAN VELASCO |
-| [HU029](HU029) | **Ver toda la información en una pantalla de las peliculas y series** | XL | X | JUAN VELASCO |
+| [HU029](HU029) | **Visualizar detalles (Título y sinopsis ) de películas y series en pantalla principal (Home)** | XL | X | JUAN VELASCO |
 
 
 //// NO LO SE AUN
