@@ -28,7 +28,7 @@
 | [HU026](HU026) | Actualizar información de las series| M |||| X ||| JUAN VELASCO | 
 | [HU027](HU027) | Actualizar información de los actores | M ||||| X || JUAN VELASCO | 
 | [HU028](HU028) | Actualizar información de los directores| M ||||| X || JUAN VELASCO | 
-| [HU029](HU029) | **Ver toda la información en una pantalla de las peliculas y series** | XL || X ||||| JUAN VELASCO |
+| [HU029](HU029) | **Ver toda la información en una pantalla de las peliculas y series (HOME)** | XL || X ||||| JUAN VELASCO |
 | [HU030](HU030) | Búsqueda por Titulo, Genero o Año de peliculas| M ||| X |||| LAURA CASTAÑEDA |
 | [HU031](HU031) | Búsqueda por Titulo, Genero o Año de series| M ||| X |||| LAURA CASTAÑEDA |
 | [HU032](HU032) | Búsqueda por nombre de actor| L| X || | | | | JUAN VELASCO |
@@ -43,6 +43,27 @@
 | [HU041](HU041) | Marcar como Vista la serie| M |||| X ||| JUAN VELASCO  | 
 | [HU042](HU042) | Ver Opiniones de Otros Usuarios| M ||||| X || JUAN VELASCO | 
 | [HU043](HU043) | Filtro Avanzado | L |||||| X | JUAN VELASCO |
+
+Historia de usuario pivote
+
+| ID | Titulo | Complejidad | Horas |
+|----|--------|-------------|-------|
+|[HU029](HU029)| Ver toda la información en una pantalla | XL | 44 |
+
+### ***Actividades***
+A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
+| ID | Descripción | Horas |
+|----|-------------|-------|
+| 1 | Diseño de la interfaz de usuario (UI) | 15 |
+| 2 | Consumo de la API | 7 |
+| 3 | Implementación de la visualización de datos | 6 |
+| 4 | Implementación de detalles de películas y series | 7 |
+| 5 | Diseño responsivo y accesibilidad | 4 |
+| 6 | Pruebas y ajustes | 5 |
+|   | Total de horas | 44 |
+
+
+
 
 | [HU017](HU017) | Reseña comentarios| S |  |  |  |  | X  | | JUAN VELASCO  | 
 | [HU018](HU018) | Gestión de comentarios| L |  |  |  |  |  | X |JUAN VELASCO| 
