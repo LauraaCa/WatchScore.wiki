@@ -51,7 +51,6 @@
 | [HU011](HU011) | Listar todas las peliculas| M | X | LAURA CASTAÑEDA |
 | [HU012](HU012) | Listar todas las series| M | X | LAURA CASTAÑEDA |
 | [HU013](HU013) | Listar todos los actores| M | X | JUAN VELASCO |
-| [HU029](HU029) | **Visualizar detalles (Título y sinopsis ) de películas y series en pantalla principal (Home)** | XL | X | JUAN VELASCO |
 | [HU032](HU032) | Búsqueda por nombre de actor| L | X | LAURA CASTAÑEDA |
 
 
