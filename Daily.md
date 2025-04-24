@@ -1,3 +1,5 @@
+
+
 ## Daily 7
 📅 **Fecha:** 08-04-2025 ⏰ **Hora:** 8:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
