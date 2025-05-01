@@ -1,4 +1,18 @@
 ## SPRINT 2
+## Daily 5
+📅 **Fecha:** 29-04-2025 ⏰ **Hora:** 2:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU020 | Laura Castañeda| Realice la creación de la entidad listas con sus diferentes atributos|Creo el servcio para que el usuario que este en sesión activa cree su lista y se guarde con su respectiva relacion |Realizare diferentes pruebas donde las listas se creen correctamente y se puedan agregen series.|
+| HU0015| Juan Velasco |Agregue en la pantalla de listado de películas la interacción para que cuando la toque me lleve a una ventana que estoy creando para que me muestre todos sus detalles. | Agrego la interacción con los actores y botones los cuales se modificaran en un futuro para realizar diferentes acciones. | Le daré mas detalles visuales para que se vean de forma ordenada.|
+
+## Daily 4
+📅 **Fecha:** 27-04-2025 ⏰ **Hora:** 6:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU012 | Laura Castañeda| Modifique el listado de las series para poder interactuar con ellas.| Cree la pantalla de información de las series   |Realizare la interacción con los actores que tenga la serie para que me redirija a otra pantalla|
+| HU0013| Juan Velasco | Cree la pantalla de vista de actores y realice el llamado a la base de datos para que me los muestre todos| Establesco el buscador de actor para encontrarlos mas rápido.| Implementare la función OnTap| 
+
 ## Daily 3
 📅 **Fecha:** 25-04-2025 ⏰ **Hora:** 4:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
