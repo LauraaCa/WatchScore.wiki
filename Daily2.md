@@ -1,4 +1,11 @@
 ## SPRINT 2
+## Daily 6
+📅 **Fecha:** 07-04-2025 ⏰ **Hora:** 8:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU020 | Laura Castañeda|
+| HU0015| Juan Velasco |
+
 ## Daily 5
 📅 **Fecha:** 02-04-2025 ⏰ **Hora:** 2:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
