@@ -3,8 +3,8 @@
 📅 **Fecha:** 07-04-2025 ⏰ **Hora:** 8:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
-| HU020 | Laura Castañeda|
-| HU0010| Juan Velasco | 
+| HU019 | Laura Castañeda| Termine de agregar las peliculas a una lista, realice la relación de series con las listas | Hago el mapeo del titulo de pelicula y serie para que se guarden en una misma lista| Realizare la pantalla de agregar contenido a las listas|
+| HU0010| Juan Velasco | Realice la creación del backend del registro de directores y actualización de la clase de actores con nuevos atributos | Modifico la pantalla de registro de actores con sus nuevos atributos | Modificare el registro de peliculas ya actores para que al agregar el directores me muestre la lista de los que están en la base de datos|
 
 ## Daily 5
 📅 **Fecha:** 02-04-2025 ⏰ **Hora:** 2:00 PM
