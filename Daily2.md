@@ -1,6 +1,6 @@
 ## SPRINT 2
 ## Daily 5
-📅 **Fecha:** 29-04-2025 ⏰ **Hora:** 2:00 PM
+📅 **Fecha:** 02-04-2025 ⏰ **Hora:** 2:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
 | HU020 | Laura Castañeda| Realice la creación de la entidad listas con sus diferentes atributos|Creo el servcio para que el usuario que este en sesión activa cree su lista y se guarde con su respectiva relacion |Realizare diferentes pruebas donde las listas se creen correctamente y se puedan agregen series.|
