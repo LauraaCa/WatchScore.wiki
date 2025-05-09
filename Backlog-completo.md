@@ -65,12 +65,6 @@ A continuación se detallan las actividades necesarias para completar la histori
 
 
 
-| [HU017](HU017) | Reseña comentarios| S |  |  |  |  | X  | | JUAN VELASCO  | 
-| [HU018](HU018) | Gestión de comentarios| L |  |  |  |  |  | X |JUAN VELASCO| 
-| [HU019](HU019) | Generar reportes| L |  |  |  |  |  X |  | LAURA CASTAÑEDA| 
-| [HU015](HU015) | Ver detalles del contenido | XL || X |||||LAURA CASTAÑEDA |
-| [HU021](HU021) | Ver y gestionar colecciones con listas personalizadas | M |  | X | |   |  |  | LAURA CASTAÑEDA |
-
 
 PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
  
