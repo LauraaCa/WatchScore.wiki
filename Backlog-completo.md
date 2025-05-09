@@ -33,8 +33,8 @@
 | [HU031](HU031) | Búsqueda por Titulo, Genero o Año de series| M ||| X |||| LAURA CASTAÑEDA |
 | [HU032](HU032) | Búsqueda por nombre de actor| L| X || | | | | JUAN VELASCO |
 | [HU033](HU033) | Búsqueda por nombre de director| L||| X |||| JUAN VELASCO |
-| [HU034](HU034) | Agregar a peliculas a favoritos||||||X|LAURA CASTAÑEDA|
-| [HU035](HU035) | Agregar a series a favoritos||||||X|JUAN VELASCO|
+| [HU034](HU034) | Agregar a peliculas a favoritos|||||||X|LAURA CASTAÑEDA|
+| [HU035](HU035) | Agregar a series a favoritos|||||||X|JUAN VELASCO|
 | [HU036](HU036) | Recomendaciones Personalizadas de peliculas y series| M ||||| X || JUAN VELASCO | 
 | [HU037](HU037) | Agregar Calificación y Comentarios públicos en peliculas| L |||| X ||| LAURA CASTAÑEDA | 
 | [HU038](HU038) | Agregar Calificación y Comentarios públicos en series| L |||| X ||| LAURA CASTAÑEDA | 
