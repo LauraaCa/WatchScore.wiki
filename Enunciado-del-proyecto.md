@@ -1,5 +1,5 @@
-# Nombre del Proyecto
-**WatchScore** - Aplicación Móvil para Gestión de Películas y Series  
+# **WatchScore** - Aplicación Móvil para Gestión de Películas y Series  
+
 
 ### Descripción General
 WatchScore es una aplicación móvil diseñada para ayudar a los usuarios a gestionar su colección de películas y series de manera sencilla y eficiente. La aplicación permitirá organizar títulos, buscar contenido, calificar películas y series, agregar favoritos y recibir recomendaciones personalizadas según sus preferencias y búsquedas.  
