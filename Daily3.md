@@ -1,0 +1,14 @@
+## SPRINT 3
+## Daily 2
+📅 **Fecha:** 12-04-2025 ⏰ **Hora:** 5:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU030 | Laura Castañeda|Se mostraron correctamente los resultados en una lista, incluyendo mensaje cuando no hay coincidencias.|Implementar la interfaz de usuario con campos de búsqueda dinámica y botón de ejecución.|Se necesita ajustar el manejo de errores si el servidor no responde.|
+| HU0014| Juan Velasco |Se resolvió el error que se presentaba al conectar el endpoint de directores con el frontend. |Aplicar estilos al buscador para mejorar la visualización y agregar la opción de búsqueda por nombre parcial.|Algunos directores no aparecen en la búsqueda debido a un problema con la codificación de caracteres.|
+
+## Daily 1
+📅 **Fecha:** 10-04-2025 ⏰ **Hora:** 1:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU030 | Laura Castañeda|Implementó un servicio que permite realizar búsquedas dinámicas según los parámetros recibidos (título, género, año). |Implementar la interfaz de usuario con campos de búsqueda dinámica y botón de ejecución.|Pendiente la validación de parámetros vacíos o nulos para evitar errores en el backend|
+| HU0014| Juan Velasco | Realice la creación del backend del listado de todos los directores |Implemento un buscador en en listado de los directores para acceder a ellos mas rapido | MResolvere un error que me da cuando agrego el endpoint de directores al front|
