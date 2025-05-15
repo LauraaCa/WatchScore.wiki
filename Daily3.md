@@ -1,4 +1,11 @@
 ## SPRINT 3
+## Daily 3
+📅 **Fecha:** 14-04-2025 ⏰ **Hora:** 3:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU031 | Laura Castañeda| Implementó un servicio que permite realizar búsquedas dinámicas según los parámetros recibidos (título, género, año) en series| Implementar la interfaz de usuario con campos de búsqueda dinámica y botón de ejecución.|Pendiente la validación de parámetros vacíos o nulos para evitar errores en el backend|
+| HU0018| Juan Velasco |Implementé el endpoint en el backend para obtener los detalles de un director por su ID| Diseñar la vista de detalle: nombre, nacionalidad, fecha nacimiento,series y peliculas producidas.| Realizar pruebas que todos los directores se estan listando de manera correcta|
+
 ## Daily 2
 📅 **Fecha:** 12-04-2025 ⏰ **Hora:** 5:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
@@ -10,5 +17,5 @@
 📅 **Fecha:** 10-04-2025 ⏰ **Hora:** 1:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
-| HU030 | Laura Castañeda|Implementó un servicio que permite realizar búsquedas dinámicas según los parámetros recibidos (título, género, año). |Implementar la interfaz de usuario con campos de búsqueda dinámica y botón de ejecución.|Pendiente la validación de parámetros vacíos o nulos para evitar errores en el backend|
+| HU030 | Laura Castañeda|Implementó un servicio que permite realizar búsquedas dinámicas según los parámetros recibidos (título, género, año) en peliculas|Implementar la interfaz de usuario con campos de búsqueda dinámica y botón de ejecución.|Pendiente la validación de parámetros vacíos o nulos para evitar errores en el backend|
 | HU0014| Juan Velasco | Realice la creación del backend del listado de todos los directores |Implemento un buscador en en listado de los directores para acceder a ellos mas rapido | MResolvere un error que me da cuando agrego el endpoint de directores al front|
