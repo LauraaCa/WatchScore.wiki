@@ -1,4 +1,12 @@
 ## SPRINT 3
+## Daily 6
+📅 **Fecha:** 21-04-2025 ⏰ **Hora:** 8:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU021 | Laura Castañeda| Termine de implementar el botón de eliminar de la lista| Realizo el backend de eliminar de la lista por nombre de pelicula | realizare validaciones de que se elimine correctamente |
+| HU0030| Juan Velasco |Revise la sesion de busqueda de directores y que haga el llamado correctamente | Mapeo solamente el nombre del director ya que me muestra todos los atributos en la vista previa | Realizare pruebas para que todo se muestre correctamente |
+
+
 ## Daily 5
 📅 **Fecha:** 19-04-2025 ⏰ **Hora:** 5:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
