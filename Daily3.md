@@ -1,4 +1,19 @@
 ## SPRINT 3
+## Daily 5
+📅 **Fecha:** 19-04-2025 ⏰ **Hora:** 5:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU031 | Laura Castañeda| |
+| HU0018| Juan Velasco ||
+
+## Daily 4
+📅 **Fecha:** 16-04-2025 ⏰ **Hora:** 8:00 PM
+| HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
+|--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
+| HU031 | Laura Castañeda| |
+| HU0018| Juan Velasco ||
+
+
 ## Daily 3
 📅 **Fecha:** 14-04-2025 ⏰ **Hora:** 3:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
