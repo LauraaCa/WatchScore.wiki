@@ -10,7 +10,7 @@
 📅 **Fecha:** 16-04-2025 ⏰ **Hora:** 8:00 PM
 | HU     | Desarrollador | ¿Qué hice?                                   |  ¿Qué hago?                       | ¿Qué voy a hacer?                    |
 |--------|---------------|------------------------------------------------|----------------------------------|-------------------------------------|
-| HU026| Laura Castañeda| |Creé la interfaz para actualizar información de series y conecté los campos al estado del componente | Probar que los datos modificados se reflejen correctamente tras guardarlos | Crear la interfaz para actualizar información de películas.|
+| HU026| Laura Castañeda| Creé la interfaz para actualizar información de series y conecté los campos al estado del componente | Probar que los datos modificados se reflejen correctamente tras guardarlos | Crear la interfaz para actualizar información de películas.|
 | HU024| Juan Velasco |Mostrar información del usuario logueado en la pantalla del perfil.| Integrar el logo de la aplicación en la pantalla login del usuario |Pantalla para la vista de listas |
 
 
