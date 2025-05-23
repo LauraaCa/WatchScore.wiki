@@ -1,7 +1,6 @@
 | ID             | Historia | PHU  | Responsable |
 |----------------|----------|-----|-------------|
-| [HU014](HU014) | Listar todos los directores| M | JUAN VELASCO |
-| [HU018](HU018) | Ver detalles de un Director en especifico|M | JUAN VELASCO |
+| [HU005](HU005) | Ver perfil del usuario | M | JUAN VELASCO |
 | [HU021](HU021) | Eliminación de películas de listas personalizadas| M |  LAURA CASTAÑEDA | 
 | [HU022](HU022) | Eliminación de series de listas personalizadas| M |  LAURA CASTAÑEDA | 
 | [HU023](HU023) | Eliminación de peliculas| M |  JUAN VELASCO | 
@@ -11,3 +10,7 @@
 | [HU030](HU030) | Búsqueda por Titulo, Genero o Año de peliculas| M |  LAURA CASTAÑEDA |
 | [HU031](HU031) | Búsqueda por Titulo, Genero o Año de series| M |  LAURA CASTAÑEDA |
 | [HU033](HU033) | Búsqueda por nombre de director| L| JUAN VELASCO |
+| [[HU037](HU037) | 	Agregar Calificación y Comentarios públicos en peliculas | L | LAURA CASTAÑEDA |
+| [[HU038](HU038) | 	Agregar Calificación y Comentarios públicos en series| L | LAURA CASTAÑEDA |
+
+
