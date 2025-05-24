@@ -10,7 +10,7 @@
 | [HU030](HU030) | Búsqueda por Titulo, Genero o Año de peliculas| M |  LAURA CASTAÑEDA |
 | [HU031](HU031) | Búsqueda por Titulo, Genero o Año de series| M |  LAURA CASTAÑEDA |
 | [HU033](HU033) | Búsqueda por nombre de director| L| JUAN VELASCO |
-| [[HU037](HU037) | 	Agregar Calificación y Comentarios públicos en peliculas | L | LAURA CASTAÑEDA |
-| [[HU038](HU038) | 	Agregar Calificación y Comentarios públicos en series| L | LAURA CASTAÑEDA |
+| [HU037](HU037) | 	Agregar Calificación y Comentarios públicos en peliculas | L | LAURA CASTAÑEDA |
+| [HU038](HU038) | 	Agregar Calificación y Comentarios públicos en series| L | LAURA CASTAÑEDA |
 
 
